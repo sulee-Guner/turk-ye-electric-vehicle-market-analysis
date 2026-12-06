@@ -27,3 +27,6 @@ The original draft's BYD figure of 45,537 is not a BEV-only figure; it includes 
 
 ## Reproducibility
 The workbook contains the cleaned source tables and calculated indicators. Charts are included as image files. Add the repository URL to the report only after publishing this folder to GitHub.
+## Interactive Power BI Dashboard
+
+[View the Interactive Dashboard](https://app.powerbi.com/groups/me/reports/91f5ab89-98e8-4bef-b4fd-1efa81813d44?ctid=94038d92-77fe-4ba6-b1b7-f5819356689c&pbi_source=linkShare)
